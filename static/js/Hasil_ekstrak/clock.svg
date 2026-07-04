@@ -1,0 +1,39 @@
+var _path, _path2;
+
+var _excluded = ["title", "titleId"];
+
+function _extends() { _extends = Object.assign || function (target) { for (var i = 1; i < arguments.length; i++) { var source = arguments[i]; for (var key in source) { if (Object.prototype.hasOwnProperty.call(source, key)) { target[key] = source[key]; } } } return target; }; return _extends.apply(this, arguments); }
+
+function _objectWithoutProperties(source, excluded) { if (source == null) return {}; var target = _objectWithoutPropertiesLoose(source, excluded); var key, i; if (Object.getOwnPropertySymbols) { var sourceSymbolKeys = Object.getOwnPropertySymbols(source); for (i = 0; i < sourceSymbolKeys.length; i++) { key = sourceSymbolKeys[i]; if (excluded.indexOf(key) >= 0) continue; if (!Object.prototype.propertyIsEnumerable.call(source, key)) continue; target[key] = source[key]; } } return target; }
+
+function _objectWithoutPropertiesLoose(source, excluded) { if (source == null) return {}; var target = {}; var sourceKeys = Object.keys(source); var key, i; for (i = 0; i < sourceKeys.length; i++) { key = sourceKeys[i]; if (excluded.indexOf(key) >= 0) continue; target[key] = source[key]; } return target; }
+
+import * as React from "react";
+
+function SvgClock(_ref, svgRef) {
+  var title = _ref.title,
+      titleId = _ref.titleId,
+      props = _objectWithoutProperties(_ref, _excluded);
+
+  return /*#__PURE__*/React.createElement("svg", _extends({
+    width: 32,
+    height: 32,
+    viewBox: "0 0 32 32",
+    fill: "#000",
+    xmlns: "http://www.w3.org/2000/svg",
+    ref: svgRef,
+    "aria-labelledby": titleId
+  }, props), title ? /*#__PURE__*/React.createElement("title", {
+    id: titleId
+  }, title) : null, _path || (_path = /*#__PURE__*/React.createElement("path", {
+    d: "M15.9998 2.66672C13.3628 2.66672 10.7849 3.4487 8.59224 4.91379C6.39958 6.37887 4.69062 8.46126 3.68145 10.8976C2.67228 13.334 2.40824 16.0148 2.92271 18.6013C3.43718 21.1877 4.70705 23.5634 6.57175 25.4281C8.43645 27.2928 10.8122 28.5627 13.3986 29.0772C15.9851 29.5917 18.6659 29.3276 21.1023 28.3184C23.5386 27.3093 25.621 25.6003 27.0861 23.4076C28.5512 21.215 29.3332 18.6371 29.3332 16C29.3332 14.2491 28.9883 12.5153 28.3182 10.8976C27.6482 9.27993 26.666 7.81007 25.4279 6.57196C24.1898 5.33385 22.72 4.35172 21.1023 3.68166C19.4846 3.01159 17.7508 2.66672 15.9998 2.66672ZM15.9998 26.6667C13.8902 26.6667 11.8279 26.0411 10.0738 24.8691C8.31964 23.697 6.95246 22.0311 6.14513 20.082C5.33779 18.1329 5.12656 15.9882 5.53813 13.9191C5.94971 11.85 6.96561 9.94934 8.45737 8.45758C9.94913 6.96582 11.8497 5.94992 13.9189 5.53834C15.988 5.12677 18.1327 5.338 20.0818 6.14534C22.0309 6.95267 23.6968 8.31984 24.8689 10.074C26.0409 11.8281 26.6665 13.8904 26.6665 16C26.6665 18.829 25.5427 21.5421 23.5423 23.5425C21.5419 25.5429 18.8288 26.6667 15.9998 26.6667Z",
+    fill: "currentColor"
+  })), _path2 || (_path2 = /*#__PURE__*/React.createElement("path", {
+    d: "M21.3332 14.6666H17.3332V10.6666C17.3332 10.313 17.1927 9.97386 16.9426 9.72381C16.6926 9.47376 16.3535 9.33328 15.9998 9.33328C15.6462 9.33328 15.3071 9.47376 15.057 9.72381C14.807 9.97386 14.6665 10.313 14.6665 10.6666V16C14.6665 16.3536 14.807 16.6927 15.057 16.9428C15.3071 17.1928 15.6462 17.3333 15.9998 17.3333H21.3332C21.6868 17.3333 22.0259 17.1928 22.276 16.9428C22.526 16.6927 22.6665 16.3536 22.6665 16C22.6665 15.6463 22.526 15.3072 22.276 15.0571C22.0259 14.8071 21.6868 14.6666 21.3332 14.6666Z",
+    fill: "currentColor"
+  })));
+}
+
+var ForwardRef = /*#__PURE__*/React.forwardRef(SvgClock);
+export default __webpack_public_path__ + "static/media/clock.bedac1aa.svg";
+export { ForwardRef as ReactComponent };
